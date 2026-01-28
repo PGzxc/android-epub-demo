@@ -1,0 +1,51 @@
+# Gradle
+.gradle
+/build
+/local.properties
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Android
+.externalNativeBuild
+.cxx
+/captures
+
+# Testing
+/coverage
+
+# Signing
+*.keystore
+!debug.keystore
+
+# Temporary files
+temp_*.txt
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs
+*.log
+
+# Build outputs
+app/build/
+build/
+
+# Gradle wrapper
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration
+local.properties
+
+# Generated files
+generated/
